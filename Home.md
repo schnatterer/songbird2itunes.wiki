@@ -34,7 +34,7 @@ songbird2itunes --help
 ## How to use songbird2itunes
 - songbird2itunes assumes a big bang migration from songbird to iTunes. That is, it expects an empty iTunes library and migrates all tracks and playlist from songbird in one go.  
   Still, it might work with non-empty libraries. If a track is already present it is not added as duplicate but all properties are overwritten (except date added). If a playlist is already present, it is added again with the new files. So take extra care when migrating to a non-empty library!
-- So let's get started: First thing you need is time. Just some rough figures: 50k tracks might take ~ 24h to completely migrate.
+- So let's get started: First thing you need is time. Just some rough figures: 50k tracks and 100 playlists might take > 24h to completely migrate.
 - Then there's only one important decision to make: Do you want to migrate the date added values? As those cannot be set in iTunes directly, songbird2itunes offer a workaround. This workaround is a bit tricky, though: It sets the system clock to the desired date and then adds the song to iTunes. If you want to use the workaround, make sure to
   - start songbird2itunes with administration rights,
   - either close iTunes or start iTunes as administrator,
