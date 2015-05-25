@@ -32,6 +32,7 @@ songbird2itunes --help
 ```
 
 ## How to use songbird2itunes
+- songbird2itunes was tested using Windows 8 and iTunes 12.1.2. It could work on other systems, though.
 - songbird2itunes assumes a big bang migration from songbird to iTunes. That is, it expects an empty iTunes library and migrates all tracks and playlist from songbird in one go.  
   Still, it might work with non-empty libraries. If a track is already present it is not added as duplicate but all properties are overwritten (except date added). If a playlist is already present, it is added again with the new files. So take extra care when migrating to a non-empty library!
 - So let's get started: First thing you need is time. Just some rough figures: 50k tracks and 100 playlists might take > 24h to completely migrate.
